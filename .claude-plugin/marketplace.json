@@ -1,0 +1,11 @@
+{
+  "name": "my-claude-skills",
+  "owner": { "name": "개인 스킬 모음" },
+  "plugins": [
+    {
+      "name": "my-skills",
+      "source": "./plugins/my-skills",
+      "description": "유튜브 정리(youtube-digest)와 모션 발표 자료(motion-slides) 스킬"
+    }
+  ]
+}
